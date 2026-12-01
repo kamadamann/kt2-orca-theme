@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "base": "light",
+  "tokens": {
+    "--background": "#f6f3ec",
+    "--foreground": "#1f1d1a",
+    "--card": "#ffffff",
+    "--card-foreground": "#1f1d1a",
+    "--popover": "#ffffff",
+    "--popover-foreground": "#1f1d1a",
+    "--primary": "#dbe8f4",
+    "--primary-foreground": "#1f3a5c",
+    "--secondary": "#ebe4d6",
+    "--secondary-foreground": "#3a3733",
+    "--muted": "#ebe4d6",
+    "--muted-foreground": "#3a3733",
+    "--accent": "#dbe8f4",
+    "--accent-foreground": "#1f1d1a",
+    "--border": "#ddd6c6",
+    "--input": "#ebe4d6",
+    "--ring": "#0b57d0"
+  },
+  "tokenColors": [
+    {
+      "scope": "comment",
+      "settings": {
+        "foreground": "#6b6560",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "scope": [
+        "keyword",
+        "storage"
+      ],
+      "settings": {
+        "foreground": "#1f3a5c"
+      }
+    },
+    {
+      "scope": "string",
+      "settings": {
+        "foreground": "#2f6b3a"
+      }
+    }
+  ]
+}

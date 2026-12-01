@@ -1,0 +1,20 @@
+{
+  "manifestVersion": 2,
+  "id": "kt2-theme",
+  "name": "KT2 ライト",
+  "version": "0.1.0",
+  "description": "KT2 の色（生成りの地・濃い文字・淡い青の差し色）を Orca に移した明るいテーマ。",
+  "engines": {
+    "orca": ">=1.4.246"
+  },
+  "execution": "data",
+  "contributes": {
+    "themes": [
+      {
+        "id": "kt2-light",
+        "title": "KT2 ライト",
+        "path": "themes/light.json"
+      }
+    ]
+  }
+}
