@@ -1,15 +1,20 @@
 {
   "manifestVersion": 2,
   "id": "kt2-theme",
-  "name": "KT2 ライト",
-  "version": "0.1.0",
-  "description": "KT2 の色（生成りの地・濃い文字・淡い青の差し色）を Orca に移した明るいテーマ。",
+  "name": "KT2 テーマ",
+  "version": "0.2.0",
+  "description": "KT2 の色を Orca に移したテーマ。「KT2 ナイト」＝今の KT2（濃紺の夜の地・白い文字・水色の差し色）、「KT2 ライト」＝生成りの地の明るい版。",
   "engines": {
     "orca": ">=1.4.246"
   },
   "execution": "data",
   "contributes": {
     "themes": [
+      {
+        "id": "kt2-night",
+        "title": "KT2 ナイト",
+        "path": "themes/night.json"
+      },
       {
         "id": "kt2-light",
         "title": "KT2 ライト",
