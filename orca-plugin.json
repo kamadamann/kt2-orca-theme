@@ -2,7 +2,7 @@
   "manifestVersion": 2,
   "id": "kt2-theme",
   "name": "KT2 テーマ",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "description": "KT2 の色を Orca に移したテーマ。「KT2 ナイト」＝今の KT2（濃紺の夜の地・白い文字・水色の差し色）、「KT2 ライト」＝生成りの地の明るい版。",
   "engines": {
     "orca": ">=1.4.246"
